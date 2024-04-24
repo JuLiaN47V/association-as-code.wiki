@@ -1,4 +1,4 @@
-## Top-Level Keys
+## Intro
 The config got following top-level-keys:
   - head[Map] -> Banner + navbar
   - body[List] -> Different departments of association
